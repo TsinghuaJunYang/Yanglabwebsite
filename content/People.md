@@ -19,7 +19,7 @@ Research interests: Urban ecosystem structure and functions, urban biodiversity,
 
 
 ***
-## Visiting scholar
+## Visiting Scholar
 
 <span style='color: green; font-weight: bold;'> Dr. Wenjuan Zhang </span>   <img src="_materials/Studentphotos/Zhangwenjuan.jpg" width="150" 
 alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
@@ -30,21 +30,9 @@ Research interests: Cultural ecosystem services, conservation and revitalization
 
 
 
-*** 
-## Postdoctoral fellow  
-
-<span style='color: green; font-weight: bold;'> Dr. Han Yan </span>   <img src="_materials/Studentphotos/Yanhan.jpg" width="150" 
-alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
-
-Email: yan_han(at)tsinghua.edu.cn  
-
-Research interests: Urban insects and interaction networks of pollinators and plants
-
-
-
 
 ***
-## PhD candidate  
+## PhD Candidate  
 
 <span style='color: green; font-weight: bold;'> Ziyi Guo </span>      <img src="_materials/Studentphotos/ZiyiGuo.jpg" width="150" 
 alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
@@ -61,17 +49,6 @@ alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
 Email: fengzm22(at)mails.tsinghua.edu.cn
 
 Reserach interests: Historical patterns of global urbanization 
-
-
-
-
-***
-<span style='color: green; font-weight: bold;'> Xinyi Liu </span>  <img src="_materials/Studentphotos/Liuxinyi.jpg" width="150" 
-alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
-
-Email: liu-xy22(at)mails.tsinghua.edu.cn
-
-Research interests: Avian frugivory in urban environments
 
 
 
@@ -145,8 +122,21 @@ Research interests: Ecological, social, and economic impacts of urbanization
 
 
 ***
+## International Exchange Student
 
-## Lab alumni
+<span style='color: green; font-weight: bold;'> Sven Steenis </span>  <img src="_materials/Studentphotos/Sven.jpg" width="150" 
+alt="Right aligned" style="float: right; margin: 0 0 5pt 5pt;">
+
+Email: svensteenis1(at)gmail.com
+
+Research interests: wildlife management
+
+
+
+
+***
+
+## Lab Alumni
 
 ### Visiting Scholars
 
@@ -160,6 +150,7 @@ Research interests: Ecological, social, and economic impacts of urbanization
 
 ### PhD Students
 
+ - Xinyi Liu (2026), RDFZ Reming University of China, Beijing, China
  - Yutong Zhang (2026), China Institute of Nuclear Information and Economics, Beijing, China
  - Yuzhi Zhang (2024), Jiangxi Provincial Department of Ecology and Environment, Jiangxi, China
  - Xiangyu Luo (2022), Sichuan Provincial Bureau of Forestry and Grassland, Sichuan, China
