@@ -57,6 +57,10 @@ Associate editor, [Landscape and Urban Planning](https://www.sciencedirect.com/j
 
 Associate editor, [Urban Forestry and Urban Greening](https://www.sciencedirect.com/journal/urban-forestry-and-urban-greening) (2017-present)
 
+Editorial member, [Cities & Nature](https://www.sciengine.com/C&N/editorial)(2026-present)
+
+Editorial member, [Natural Capital](https://www.sciengine.com/NC/editorial) (2026-present)
+
 Editorial member, [Landscape Architecture and Sustainability](https://www.sciencedirect.com/journal/landscape-architecture-and-sustainability) (2025-present)
 
 Editorial member, [Landscape Architecture Frontiers](https://journal.hep.com.cn/laf/EN/home) (2023-present)
@@ -72,6 +76,7 @@ Editorial member, [Journal of Chinese Urban Forestry](https://journals.caf.ac.cn
 Editorial member, [Agricultural and Forest Meteorology](https://www.sciencedirect.com/journal/agricultural-and-forest-meteorology) (2016-2026)
 
 ### Affiliation
+Membe, IUCN Commission on Ecosystem Management, (2026-)
 
 Deputy Chair, Digital Ecology Committee, Chinese National Committee of ISDE, (2024-)
 
